@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    {{> header}}
+    <title>{{common.titol}}</title>
+</head>
+<body>
+    {{> menu}}
+
+    <main class="container">
+        <h1>Benvingut a {{common.titol}}</h1>
+
+        <section class="cols-2">
+            <article class="card">
+                <h2>Pel·lícules destacades</h2>
+                <ul class="list">
+                    {{#each movies}}
+                        <li class="list-item">
+                            <strong>{{title}}</strong> ({{release_year}})<br>
+                            <span class="muted">{{actors}}</span>
+                        </li>
+                    {{/each}}
+                </ul>
+            </article>
+
+            <article class="card">
+                <h2>Categories</h2>
+                <ul class="list">
+                    {{#each categories}}
+                        <li class="list-item">{{name}}</li>
+                    {{/each}}
+                </ul>
+            </article>
+        </section>
+    </main>
+
+    {{> footer}}
+</body>
+</html>

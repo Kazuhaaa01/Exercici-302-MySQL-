@@ -1,0 +1,146 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe7;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #5b6472;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --border: #e5ddd0;
+  --shadow: 0 20px 40px rgba(17, 24, 39, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top, rgba(15, 118, 110, 0.12), transparent 30%),
+    linear-gradient(180deg, #f8f3eb 0%, var(--bg) 100%);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 1rem auto 2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.topbar,
+.panel,
+.hero,
+.footer {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+}
+
+.topbar {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.brand__logo {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: white;
+  font-weight: 700;
+}
+
+.brand__text {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.brand__text span,
+.eyebrow,
+.footer p,
+.panel p,
+.hero p {
+  color: var(--muted);
+}
+
+.menu {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  background: #f6f1e8;
+  border: 1px solid transparent;
+}
+
+.menu a:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+.content {
+  display: grid;
+  gap: 1rem;
+}
+
+.hero,
+.panel,
+.footer {
+  padding: 1.5rem;
+}
+
+.hero h1,
+.panel h2 {
+  margin: 0.25rem 0 0.6rem;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.footer {
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .menu {
+    width: 100%;
+  }
+}
+body {
+  font-family: Roboto;
+  font-size: 1.1em;
+}
